@@ -1,0 +1,12 @@
+numbers={} 
+numbers=set(numbers) 
+
+
+while True:
+    s=int(input('Enter some numbers and we will tell you which are unique. Enter -1 to stop' ))
+    if s==-1:
+        break
+    numbers.add(s)
+    
+
+print(len(numbers))
